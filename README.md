@@ -34,7 +34,5 @@ Emphasis on player controls, combat systems, game feel, and AI (NPCs) in C++ and
 ---
 
 ## Contact & Links
-
-* **GitHub:** [github.com/RizatdinovNail](https://github.com/RizatdinovNail)
 * **LinkedIn:** [www.linkedin.com/in/rizatdinovnail](www.linkedin.com/in/rizatdinovnail)
 * **Email:** `rizatdinovnail.job@gmail.com`
