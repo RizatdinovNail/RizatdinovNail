@@ -1,38 +1,48 @@
 # Nail Rizatdinov
+**Gameplay Programmer | C++ & Unreal Engine | C# & Unity**
 
-**Gameplay Programmer | C++ & Unreal Engine | C# & Unity | Combat, AI & Player Mechanics**
+Building responsive player controls, combat systems, game feel, and NPC AI with modular, designer-tunable architecture.
 
-Emphasis on player controls, combat systems, game feel, and AI (NPCs) in C++ and C#. 
-
----
-
-## Core Focus Areas
-
-* **Player Mechanics and Feel:** Dynamic movement, camera and input smoothing, state machines, and fine tuning of parameters in action and interactive systems.
-* **Combat Systems:** Hit detection, combo and action flow states, damage and effects handling, cooldowns, and feedback system integration.
-* **Gameplay AI:** Perception, decision making, pathfinding, tactical behavior, and encounter timing of NPCs and enemy characters.
-* **Game Engine Architecture:** Modularity of gameplay systems, clean interface between code and game designer data, and sustainable iteration process.
-
----
-
-## Technical Stack
-
-* **Languages:** C++, C#
-* **Engines:** Unreal Engine, Unity
-* **Systems:** Gameplay Programming, Combat Architecture, AI Behaviors, Player Controllers, State Machines
-* **Workflow & Tools:** Git, Debugging and Profiling, Designer-Facing Configuration, Modular Component Design
+[LinkedIn](https://www.linkedin.com/in/rizatdinovnail) • [GitHub](https://github.com/RizatdinovNail) • rizatdinovnail.job@gmail.com
 
 ---
 
 ## Featured Projects
 
-* **Turn_Based_Combat_Game - Raylib / C++** — Prototype of a turn based combat, based on light DnD (Dungeons and Dragons) ruleset. Made in C++ using raylib.
-  * *Repository:* [https://github.com/RizatdinovNail/Turn_Based_Combat_Game](https://github.com/RizatdinovNail/Turn_Based_Combat_Game)
-* **El Archivo del Tiempo - Unity / C#** — Narrative adventure game developed in Unity/C# by a 6-person university team. Lead Programmer.
-  * *Repository:* [https://github.com/RizatdinovNail/El-Archivo-Del-Tiempo](https://github.com/RizatdinovNail/El-Archivo-Del-Tiempo)
+### [Chess_Engine](https://github.com/RizatdinovNail/Chess_Engine) — C++ / raylib
+Scratch-built chess engine and board prototype focused on deterministic rules and clean separation between simulation and rendering.
+- **Core Systems:** Board representation, legal move validation, AI evaluation using Alfa-Beta pruning, turn and game-state flow, and input handling.
+- **Architecture:** Decoupled simulation logic from raylib rendering to support testable rules and straightforward extension.
+
+### [Turn_Based_Combat_Game](https://github.com/RizatdinovNail/Turn_Based_Combat_Game) — C++ / raylib
+Turn-based combat prototype inspired by a lightweight D&D ruleset.
+- **Core Systems:** Action and turn sequencing, targeting and resolution pipelines, AI Behaviour Tree and Finite State Machine, damage/modifier handling, and combat state transitions.
+- **Architecture:** Data-oriented stat and rule structures built for rapid balancing without rewriting core gameplay loops.
 
 ---
 
-## Contact & Links
-* **LinkedIn:** [www.linkedin.com/in/rizatdinovnail](www.linkedin.com/in/rizatdinovnail)
-* **Email:** `rizatdinovnail.job@gmail.com`
+## Core Focus Areas
+
+- **Player Mechanics & Game Feel:** Movement controllers, camera and input smoothing, state machines, and responsive parameter tuning.
+- **Combat Systems:** Hit detection, combo and action flow states, damage and status effects, cooldowns, and feedback integration.
+- **Gameplay AI:** Perception, decision-making, pathfinding, tactical behaviors, and encounter pacing.
+- **Engine Architecture:** Modular components, clean code-to-designer data interfaces, and maintainable iteration workflows.
+
+---
+
+## Technical Stack
+
+| Category | Tools & Technologies |
+| :--- | :--- |
+| **Languages** | C++, C# |
+| **Engines & Frameworks** | Unreal Engine, Unity, raylib |
+| **Gameplay Systems** | State Machines, Combat Architecture, AI Behaviors, Player Controllers |
+| **Workflow** | Git, Debugging & Profiling, Data-Driven Configuration, Component Design |
+
+---
+
+## Contact
+
+- **LinkedIn:** https://www.linkedin.com/in/rizatdinovnail
+- **GitHub:** https://github.com/RizatdinovNail
+- **Email:** `rizatdinovnail.job@gmail.com`
